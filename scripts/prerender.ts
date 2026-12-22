@@ -97,6 +97,21 @@ function renderFooter(): string {
   `;
 }
 
+const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }> = {
+  '/src/assets/images/aarav-lounge-sofa-burma-teak-boucle.webp': { width: 1000, height: 747 },
+  '/src/assets/images/alibaug-coastal-teak-verandah-terrace.webp': { width: 1000, height: 747 },
+  '/src/assets/images/bengaluru-white-oak-home-study.webp': { width: 1000, height: 747 },
+  '/src/assets/images/burma-teak-living-room-sofa.webp': { width: 1280, height: 714 },
+  '/src/assets/images/kaveri-cane-armchair-solid-teak.webp': { width: 1000, height: 747 },
+  '/src/assets/images/mumbai-luxury-curved-velvet-salon.webp': { width: 1200, height: 670 },
+  '/src/assets/images/nashik-carpenter-teak-joinery-workshop.webp': { width: 1200, height: 670 },
+  '/src/assets/images/nashik-walnut-minimalist-bedroom-suite.webp': { width: 1000, height: 747 },
+  '/src/assets/images/pune-solid-burma-teak-dining-room.webp': { width: 1000, height: 747 },
+  '/src/assets/images/sahyadri-solid-burma-teak-dining-table.webp': { width: 1000, height: 747 },
+  '/src/assets/images/sofa-upholstery-swatches-floor-plan.webp': { width: 1200, height: 670 },
+  '/src/assets/images/vana-platform-bed-walnut-cane-headboard.webp': { width: 1000, height: 747 },
+};
+
 function renderPageHtml(
   seo: SeoEntry,
   imageSrc: string,
@@ -105,8 +120,10 @@ function renderPageHtml(
 ): string {
   const canonicalUrl = `${ORIGIN}${seo.url}`;
   const ogImageUrl = toAbsoluteImageUrl(imageSrc);
+  const dims = IMAGE_DIMENSIONS[imageSrc] || { width: 1280, height: 714 };
 
-  let html = baseTemplate;
+  // Rewrite any default origin occurrences (including JSON-LD @id, url, logo, image)
+  let html = baseTemplate.replaceAll(DEFAULT_ORIGIN, ORIGIN);
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(seo.title)}</title>`);
   html = html.replace(
     /<meta\s+name="description"[\s\S]*?\/>/,
@@ -137,6 +154,14 @@ function renderPageHtml(
     `<meta property="og:image" content="${escapeHtml(ogImageUrl)}" />`
   );
   html = html.replace(
+    /<meta\s+property="og:image:width"[\s\S]*?\/>/,
+    `<meta property="og:image:width" content="${dims.width}" />`
+  );
+  html = html.replace(
+    /<meta\s+property="og:image:height"[\s\S]*?\/>/,
+    `<meta property="og:image:height" content="${dims.height}" />`
+  );
+  html = html.replace(
     /<meta\s+property="og:image:alt"[\s\S]*?\/>/,
     `<meta property="og:image:alt" content="${escapeHtml(imageAlt)}" />`
   );
@@ -151,6 +176,10 @@ function renderPageHtml(
   html = html.replace(
     /<meta\s+name="twitter:image"[\s\S]*?\/>/,
     `<meta name="twitter:image" content="${escapeHtml(ogImageUrl)}" />`
+  );
+  html = html.replace(
+    /<meta\s+name="twitter:image:alt"[\s\S]*?\/>/,
+    `<meta name="twitter:image:alt" content="${escapeHtml(imageAlt)}" />`
   );
 
   const shell = `<div id="root">${renderNav()}<main class="max-w-7xl mx-auto px-6 py-12">${mainHtml}</main>${renderFooter()}</div>`;
