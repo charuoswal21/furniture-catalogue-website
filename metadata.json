@@ -1,0 +1,6 @@
+{
+  "name": "CASAORA — Bespoke Architectural Furniture",
+  "description": "Designed for Living. Crafted for Comfort. Heirloom solid-timber furniture proportioned for contemporary Indian homes, crafted to order in Nashik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — CASAORA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c3cd79929c102fe0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#023727',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F4E3D',
+        'light-on-primary-container': '#8EBEA8',
+        'light-secondary': '#914C18',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDA468',
+        'light-on-secondary-container': '#763802',
+        'light-tertiary': '#4D2320',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#683935',
+        'light-on-tertiary-container': '#E5A49E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FAF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FAF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F4F0',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#E9E8E4',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#DCE5DE',
+        'light-on-surface-variant': '#414944',
+        'light-outline': '#717974',
+        'light-outline-variant': '#C0C8C3',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F1ED',
+        'light-inverse-primary': '#A0D1BB',
+        'dark-primary': '#A0D1BB',
+        'dark-on-primary': '#033828',
+        'dark-primary-container': '#1F4E3D',
+        'dark-on-primary-container': '#8EBEA8',
+        'dark-secondary': '#FFB689',
+        'dark-on-secondary': '#512400',
+        'dark-secondary-container': '#733500',
+        'dark-on-secondary-container': '#F9A065',
+        'dark-tertiary': '#F9B6B0',
+        'dark-on-tertiary': '#4E2421',
+        'dark-tertiary-container': '#683935',
+        'dark-on-tertiary-container': '#E5A49E',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383937',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#414944',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8A938D',
+        'dark-outline-variant': '#414944',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#396755',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-hover': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&amp;family=Lato:wght@400;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <!-- Shared Header Shell -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex items-center gap-3" aria-label="CASAORA Home">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="text-light-primary">
+          <rect x="2" y="2" width="24" height="24" stroke="currentColor" stroke-width="1.5"></rect>
+          <path d="M8 26V13C8 9.68629 10.6863 7 14 7C17.3137 7 20 9.68629 20 13V26" stroke="currentColor" stroke-width="1.5"></path>
+          <line x1="14" y1="7" x2="14" y2="26" stroke="#914C18" stroke-width="1.2"></line>
+        </svg>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-wide text-light-on-surface">CASAORA</span>
+      </a>
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Home</a>
+        <a href="../collections/Collections.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Collections</a>
+        <a href="../about/AboutUs.html" class="font-body text-body-md font-bold text-light-primary border-b border-light-primary pb-1">About Us</a>
+        <a href="../blogs/Blogs.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Blogs</a>
+        <a href="../contact/ContactUs.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../contact/ContactUs.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Enquire Now</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-md flex flex-col gap-gutter-md">
+      <a href="../home/Home.html" class="font-body text-body-md text-light-on-surface">Home</a>
+      <a href="../collections/Collections.html" class="font-body text-body-md text-light-on-surface">Collections</a>
+      <a href="../about/AboutUs.html" class="font-body text-body-md font-bold text-light-primary">About Us</a>
+      <a href="../blogs/Blogs.html" class="font-body text-body-md text-light-on-surface">Blogs</a>
+      <a href="../contact/ContactUs.html" class="font-body text-body-md text-light-on-surface">Contact</a>
+      <a href="../contact/ContactUs.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm uppercase tracking-widest">
+        <span data-design-text-token="label-lg" class="font-body text-label-lg">Enquire Now</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="min-h-screen">
+
+    <!-- Hero Banner -->
+    <section class="bg-light-surface-container-low border-b border-light-outline-variant py-section-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-secondary">Our Story · Nashik Atelier</span>
+          <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+            Designed for Living. Crafted for Comfort.
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            CASAORA began in Nashik, Maharashtra with a straightforward conviction: Indian homes deserve furniture built with the structural honesty of heirloom joinery and the quiet restraint of contemporary architecture.
+          </p>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="aspect-[16/10] overflow-hidden rounded-sm border border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSh7gSfJ5G6fSk20YNht0h8zYUEIQf_Pa2OCrgGnxSBa0DJ03xD4mi9GE1L-XLI781x74MOI4ZLDs9kjY5q8zovLbNikfVc1EYvM-3WbGbrSpD60ti8w8XFoXn13h2rQeTFR8WTrkax1y5X7X8eal5wKNlXvtzgFsssHyga-VyStHly1Sw5z241KevMALIwgQ-eb2xCdVPsPuKq1GqnbY0CyRy5XHjlNA3CQx5Ni_NtQ8EAlLY83s" alt="CASAORA master carpenter hand-planing teak joinery" class="w-full h-full object-cover" data-stitch-original-src="663a4dd04a2a7dd3===../../images/craft_workshop.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Philosophy & Craftsmanship -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-section-lg border-b border-light-outline-variant">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-secondary">01 · Philosophy</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Furniture as Quiet Architecture</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            We do not manufacture fast, disposable furniture or stock crowded warehouses. Every sofa, dining table, and bed in the CASAORA catalogue is made to order—allowing our artisans to honour timber grain, proportion, and tactile comfort without compromise.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            By operating strictly as a design catalogue and consultation studio, we give homeowners and interior architects the freedom to refine dimensions, timber oils, and upholstery weaves before a single plank is cut.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-secondary">02 · Craftsmanship</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Joinery That Outlasts Decades</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Inside our Nashik workshop, third-generation carpenters pair traditional mortise-and-tenon, bridle, and dovetail joinery with precision CNC calibration. We avoid exposed metal brackets wherever timber can lock into timber.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            All surfaces are hand-sanded through five progressive grits and sealed with zero-VOC European hardwax oils, preserving the warm, open-pore tactility of Burma teak, American walnut, and white oak.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quality Standards -->
+    <section class="bg-light-primary text-light-on-primary py-section-lg border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-on-primary-container">Quality Standards</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary">Built for the Indian Climate</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <div class="bg-light-primary-container border border-light-on-primary-container/30 rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-on-primary-container">10–12% MOISTURE</span>
+            <h3 class="font-headline text-headline-sm text-light-on-primary">Precision Kiln Seasoning</h3>
+            <p class="font-body text-body-md text-light-surface-container-low">Every timber batch is kiln-dried to resist monsoon humidity swells and dry summer shrinkage across coastal and inland India.</p>
+          </div>
+          <div class="bg-light-primary-container border border-light-on-primary-container/30 rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-on-primary-container">45,000+ RUBS</span>
+            <h3 class="font-headline text-headline-sm text-light-on-primary">Performance Upholstery</h3>
+            <p class="font-body text-body-md text-light-surface-container-low">Our bouclé, Belgian linen, and cotton-velvet textiles pass commercial-grade abrasion tests for everyday family living.</p>
+          </div>
+          <div class="bg-light-primary-container border border-light-on-primary-container/30 rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-on-primary-container">10-YEAR WARRANTY</span>
+            <h3 class="font-headline text-headline-sm text-light-on-primary">Commitment to Clients</h3>
+            <p class="font-body text-body-md text-light-surface-container-low">Every piece carries a 10-year structural joinery guarantee and lifetime timber re-conditioning guidance from our atelier.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-section-lg text-center flex flex-col items-center gap-gutter-md">
+      <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Begin a Conversation With Our Atelier</h2>
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-xl">Explore our collections or book a personal consultation in Nashik or over video call.</p>
+      <div class="flex flex-wrap justify-center gap-gutter-md pt-gutter-sm">
+        <a href="../collections/Collections.html" class="border border-light-primary text-light-primary px-gutter-xl py-3 rounded-sm font-body text-label-lg uppercase tracking-widest hover:bg-light-surface-container transition-colors duration-state-change">Explore Collection</a>
+        <a href="../contact/ContactUs.html" class="bg-light-primary text-light-on-primary px-gutter-xl py-3 rounded-sm font-body text-label-lg uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">Get in Touch</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer Shell -->
+  <footer class="bg-light-primary text-light-on-primary border-t border-light-primary-container">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section-md grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-md">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-wide text-light-on-primary">CASAORA</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Designed for Living. Crafted for Comfort.</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-surface-container-low">Architectural solid-wood furniture crafted to order in Nashik, Maharashtra.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-lg" class="font-body text-label-lg uppercase tracking-widest text-light-on-primary-container mb-1">Collections</h3>
+        <a href="../collections/Collections.html?category=living-room" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Living Room Furniture</a>
+        <a href="../collections/Collections.html?category=bedroom" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Bedroom Furniture</a>
+        <a href="../collections/Collections.html?category=dining-room" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Dining Room Furniture</a>
+        <a href="../collections/Collections.html?category=office" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Office Furniture</a>
+        <a href="../collections/Collections.html?category=outdoor" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Outdoor Furniture</a>
+        <a href="../collections/Collections.html?category=luxury" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Luxury Furniture</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-lg" class="font-body text-label-lg uppercase tracking-widest text-light-on-primary-container mb-1">Studio &amp; Journal</h3>
+        <a href="../home/Home.html" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Home</a>
+        <a href="../about/AboutUs.html" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">About Us</a>
+        <a href="../blogs/Blogs.html" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Blogs</a>
+        <a href="../contact/ContactUs.html" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Contact &amp; Enquiry</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-lg" class="font-body text-label-lg uppercase tracking-widest text-light-on-primary-container mb-1">Contact</h3>
+        <a href="mailto:hello@casaora.in" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">hello@casaora.in</a>
+        <a href="tel:+919876543210" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary tabular-nums">+91 98765 43210</a>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">WhatsApp Consultation</a>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Nashik, Maharashtra, India</p>
+      </div>
+    </div>
+    <div class="border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">© 2026 CASAORA Furniture Atelier. All rights reserved.</p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container">Catalogue Showcase · Enquiries Only</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      var btn = document.getElementById('mobile-menu-btn');
+      var menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function() {
+          var isHidden = menu.hasAttribute('hidden');
+          if (isHidden) { menu.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); }
+          else { menu.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

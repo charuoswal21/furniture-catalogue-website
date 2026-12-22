@@ -1,0 +1,544 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furniture Details — CASAORA</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c3cd79929c102fe0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#023727',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F4E3D',
+        'light-on-primary-container': '#8EBEA8',
+        'light-secondary': '#914C18',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDA468',
+        'light-on-secondary-container': '#763802',
+        'light-tertiary': '#4D2320',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#683935',
+        'light-on-tertiary-container': '#E5A49E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F5',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FAF9F5',
+        'light-surface-dim': '#DBDAD6',
+        'light-surface-bright': '#FAF9F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F4F0',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#E9E8E4',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#DCE5DE',
+        'light-on-surface-variant': '#414944',
+        'light-outline': '#717974',
+        'light-outline-variant': '#C0C8C3',
+        'light-inverse-surface': '#30312E',
+        'light-inverse-on-surface': '#F2F1ED',
+        'light-inverse-primary': '#A0D1BB',
+        'dark-primary': '#A0D1BB',
+        'dark-on-primary': '#033828',
+        'dark-primary-container': '#1F4E3D',
+        'dark-on-primary-container': '#8EBEA8',
+        'dark-secondary': '#FFB689',
+        'dark-on-secondary': '#512400',
+        'dark-secondary-container': '#733500',
+        'dark-on-secondary-container': '#F9A065',
+        'dark-tertiary': '#F9B6B0',
+        'dark-on-tertiary': '#4E2421',
+        'dark-tertiary-container': '#683935',
+        'dark-on-tertiary-container': '#E5A49E',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383937',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#414944',
+        'dark-on-surface-variant': '#C0C8C3',
+        'dark-outline': '#8A938D',
+        'dark-outline-variant': '#414944',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#30312E',
+        'dark-inverse-primary': '#396755',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-hover': '500ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&amp;family=Lato:wght@400;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <!-- Shared Header Shell -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex items-center gap-3" aria-label="CASAORA Home">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="text-light-primary">
+          <rect x="2" y="2" width="24" height="24" stroke="currentColor" stroke-width="1.5"></rect>
+          <path d="M8 26V13C8 9.68629 10.6863 7 14 7C17.3137 7 20 9.68629 20 13V26" stroke="currentColor" stroke-width="1.5"></path>
+          <line x1="14" y1="7" x2="14" y2="26" stroke="#914C18" stroke-width="1.2"></line>
+        </svg>
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-wide text-light-on-surface">CASAORA</span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Home</a>
+        <a href="../collections/Collections.html" class="font-body text-body-md font-bold text-light-primary border-b border-light-primary pb-1">Collections</a>
+        <a href="../about/AboutUs.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About Us</a>
+        <a href="../blogs/Blogs.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Blogs</a>
+        <a href="../contact/ContactUs.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../contact/ContactUs.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Enquire Now</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-lg py-gutter-md flex flex-col gap-gutter-md">
+      <a href="../home/Home.html" class="font-body text-body-md text-light-on-surface">Home</a>
+      <a href="../collections/Collections.html" class="font-body text-body-md font-bold text-light-primary">Collections</a>
+      <a href="../about/AboutUs.html" class="font-body text-body-md text-light-on-surface">About Us</a>
+      <a href="../blogs/Blogs.html" class="font-body text-body-md text-light-on-surface">Blogs</a>
+      <a href="../contact/ContactUs.html" class="font-body text-body-md text-light-on-surface">Contact</a>
+      <a href="../contact/ContactUs.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-2.5 rounded-sm uppercase tracking-widest">
+        <span data-design-text-token="label-lg" class="font-body text-label-lg">Enquire Now</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="min-h-screen">
+
+    <!-- Breadcrumb -->
+    <div class="bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-3 flex items-center justify-between gap-gutter-md">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant">
+          <a href="../collections/Collections.html" class="hover:text-light-primary">Collections</a>
+          <span>/</span>
+          <span id="bc-category">Living Room Furniture</span>
+          <span>/</span>
+          <span id="bc-name" class="text-light-on-surface">Aarav Lounge Sofa</span>
+        </nav>
+        <a href="../collections/Collections.html" class="inline-flex items-center gap-1 font-label text-label-md text-light-primary hover:underline">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Back to Catalogue</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Product Showcase -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-section-md border-b border-light-outline-variant">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Multiple Product Photographs -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <div class="aspect-[4/3] bg-light-surface-container border border-light-outline-variant rounded-sm overflow-hidden">
+            <img id="main-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrBbIa-Rka0L7K3inoeLTgjHoqwm2Hb3RAA61xe6tL2jD9ztz-Vos8TMgjrkiQTaGdUrcsK5Fhg-lX-DnjwHG7dvdxqjJ0F1wolShL1uYvRBisbU4RDswQWmLaB04-8pWsI5qk0L-n-LO7RrJQT3mdVMVj18odM8O25BgecsGjLisv6omcKB2WzOPFhcjJMYgSLmoAhZcc2gM9RuWF2zo7FOE49-WA0rNhFdCAXVPR4VMH1ZGAb2gl5Twkk" alt="Aarav Lounge Sofa" class="w-full h-full object-cover" data-stitch-original-src="ed0bb1bb577c45cf===../../images/prod_sofa_detail.jpg">
+          </div>
+          <div id="thumb-gallery" class="grid grid-cols-3 gap-gutter-md">
+            <!-- Populated by script -->
+          </div>
+        </div>
+
+        <!-- Right: Specifications & Enquiry -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span id="item-category" data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-secondary">Living Room Furniture</span>
+            <h1 id="item-name" data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface">Aarav Lounge Sofa</h1>
+            <p id="item-desc" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty pt-1">
+              Proportioned for generous Indian living rooms, the Aarav Lounge Sofa pairs a solid Burma teak plinth with deep, high-resilience cushions wrapped in tactile Belgian bouclé.
+            </p>
+          </div>
+
+          <div class="border-t border-b border-light-outline-variant py-gutter-md flex flex-col gap-gutter-md">
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Material &amp; Finish</span>
+              <p id="item-material" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface mt-1">Kiln-dried Burma Teak frame · Natural Matte Oil &amp; Warm Walnut Stain · Belgian Bouclé upholstery</p>
+            </div>
+
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Available Colours</span>
+              <div id="item-colours" class="flex flex-wrap gap-gutter-sm mt-2">
+                <!-- Swatch pills -->
+              </div>
+            </div>
+
+            <div>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Dimensions</span>
+              <p id="item-dimensions" data-design-text-token="title-md" class="font-label text-title-md text-light-primary tabular-nums mt-1">W 220 × D 95 × H 78 cm · Seat Height 42 cm</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-gutter-sm">
+            <a id="enquire-cta" href="../contact/ContactUs.html?furniture=Aarav%20Lounge%20Sofa&amp;category=Living%20Room%20Furniture" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-lg py-3.5 rounded-sm uppercase tracking-widest hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Enquire About This Design</span>
+            </a>
+            <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs border border-light-primary text-light-primary px-gutter-lg py-3.5 rounded-sm uppercase tracking-widest hover:bg-light-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">WhatsApp</span>
+            </a>
+          </div>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Crafted to order in 4–6 weeks at our Nashik atelier. Custom dimensions and fabric swatches available upon enquiry.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Features & Specifications + Maintenance -->
+    <section class="bg-light-surface-container-low border-b border-light-outline-variant py-section-md">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Features &amp; Specifications</h2>
+          <ul id="item-specs" class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+            <!-- Populated by script -->
+          </ul>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Care &amp; Maintenance Information</h2>
+          <ul id="item-care" class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+            <!-- Populated by script -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Furniture -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-section-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-end justify-between">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-light-secondary">Pair With</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Related Furniture Designs</h2>
+          </div>
+          <a href="../collections/Collections.html" class="font-body text-label-lg uppercase tracking-widest text-light-primary hover:underline">Full Catalogue →</a>
+        </div>
+
+        <div id="related-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated by script -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer Shell -->
+  <footer class="bg-light-primary text-light-on-primary border-t border-light-primary-container">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section-md grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-md">
+        <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-wide text-light-on-primary">CASAORA</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">Designed for Living. Crafted for Comfort.</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-surface-container-low">Architectural solid-wood furniture crafted to order in Nashik, Maharashtra.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-lg" class="font-body text-label-lg uppercase tracking-widest text-light-on-primary-container mb-1">Collections</h3>
+        <a href="../collections/Collections.html?category=living-room" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Living Room Furniture</a>
+        <a href="../collections/Collections.html?category=bedroom" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Bedroom Furniture</a>
+        <a href="../collections/Collections.html?category=dining-room" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Dining Room Furniture</a>
+        <a href="../collections/Collections.html?category=office" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Office Furniture</a>
+        <a href="../collections/Collections.html?category=outdoor" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Outdoor Furniture</a>
+        <a href="../collections/Collections.html?category=luxury" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Luxury Furniture</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-lg" class="font-body text-label-lg uppercase tracking-widest text-light-on-primary-container mb-1">Studio &amp; Journal</h3>
+        <a href="../home/Home.html" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Home</a>
+        <a href="../about/AboutUs.html" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">About Us</a>
+        <a href="../blogs/Blogs.html" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Blogs</a>
+        <a href="../contact/ContactUs.html" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">Contact &amp; Enquiry</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-lg" class="font-body text-label-lg uppercase tracking-widest text-light-on-primary-container mb-1">Contact</h3>
+        <a href="mailto:hello@casaora.in" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">hello@casaora.in</a>
+        <a href="tel:+919876543210" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary tabular-nums">+91 98765 43210</a>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-light-surface-container-low hover:text-light-on-primary">WhatsApp Consultation</a>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Nashik, Maharashtra, India</p>
+      </div>
+    </div>
+    <div class="border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">© 2026 CASAORA Furniture Atelier. All rights reserved.</p>
+        <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container">Catalogue Showcase · Enquiries Only</p>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="ed0bb1bb577c45cf===../../images/prod_sofa_detail.jpg|||1fea2c9429b4716b===../../images/hero_living_room.jpg|||e14cd2dbcb163412===../../images/cat_living.jpg|||edaeb7d589aee9fb===../../images/prod_armchair.jpg|||e14cd2dbcb163412===../../images/cat_living.jpg|||1fea2c9429b4716b===../../images/hero_living_room.jpg|||fd7ca1d5b5f8294f===../../images/prod_dining_table.jpg|||cf2f82ca3d027310===../../images/cat_dining.jpg|||663a4dd04a2a7dd3===../../images/craft_workshop.jpg|||824a75aa738b43e5===../../images/prod_bed_frame.jpg|||ad5378b63d5d6b98===../../images/cat_bedroom.jpg|||663a4dd04a2a7dd3===../../images/craft_workshop.jpg|||e3b30dc4a78e584e===../../images/prod_desk_study.jpg|||933a30e0a39728ae===../../images/cat_office.jpg|||663a4dd04a2a7dd3===../../images/craft_workshop.jpg">
+    (function() {
+      var btn = document.getElementById('mobile-menu-btn');
+      var menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function() {
+          var isHidden = menu.hasAttribute('hidden');
+          if (isHidden) { menu.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); }
+          else { menu.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+
+      var ITEMS = {
+        'aarav-lounge-sofa': {
+          name: 'Aarav Lounge Sofa',
+          category: 'Living Room Furniture',
+          desc: 'Proportioned for generous Indian living rooms, the Aarav Lounge Sofa pairs a solid Burma teak plinth with deep, high-resilience cushions wrapped in tactile Belgian bouclé.',
+          material: 'Kiln-dried Burma Teak frame · Natural Matte Oil & Warm Walnut Stain · Belgian Bouclé upholstery (48,000 Martindale rubs)',
+          colours: ['Oatmeal Bouclé', 'Forest Linen', 'Warm Sand'],
+          dimensions: 'W 220 × D 95 × H 78 cm · Seat Height 42 cm · Arm Height 61 cm',
+          photos: ['https://lh3.googleusercontent.com/aida/ALJJyrBbIa-Rka0L7K3inoeLTgjHoqwm2Hb3RAA61xe6tL2jD9ztz-Vos8TMgjrkiQTaGdUrcsK5Fhg-lX-DnjwHG7dvdxqjJ0F1wolShL1uYvRBisbU4RDswQWmLaB04-8pWsI5qk0L-n-LO7RrJQT3mdVMVj18odM8O25BgecsGjLisv6omcKB2WzOPFhcjJMYgSLmoAhZcc2gM9RuWF2zo7FOE49-WA0rNhFdCAXVPR4VMH1ZGAb2gl5Twkk', 'https://lh3.googleusercontent.com/aida/ALJJyrALmRoQOuPvUYD75JwPqFKHTdU5h2dU0tGk81avGFvJQ2Ydf7zWARYlPyqHQB7hir48Z4LGqBbLoaSQH_HSeSJgx5kxnR5ayycT7k2KRuYeA-gIwpAkeO0KnZlDNlNGxrzxeYGLu4O4xMRVCWFiloCz4WuWXfIHwzc7NpQsAb9_UW33SRZnWvoJ2wBfByWzXtmqQvBfq3KctKobZ5n-boJzAbOrwZGvBArWW6qkk8I1DzG8Z3F9pRDsle0', 'https://lh3.googleusercontent.com/aida/ALJJyrAWQu97lPu5xpRiO-hD7rKotLMs4DxDl6owctTh-PJ_AVEuAZJMh_5iGGPdopu8yQSX4_rW5MqRRcJ2Qkbl3QbsNcXi5Lhury7ROYmpwDfLUWi2KUw-k3O7987aCrAwwbOtQo65MAOh6hfonlHvEz2aunKwGUxEdvxVuTL3RN7jwkrKupTNezh8fwlrDbXiTCXxyktxpslkiWJMq3qzWHGvebIVVHjaYD6HK_jLbcHNuTrv'],
+          specs: [
+            'Mortise-and-tenon solid Burma teak undercarriage seasoned to 10–12% moisture.',
+            'Multi-density HR foam core topped with down-alternative feather wrap.',
+            'Removable, dry-clean-friendly zippered seat and back cushion covers.',
+            'Available in 2-seater (180 cm), 3-seater (220 cm), and custom L-sectional layouts.'
+          ],
+          care: [
+            'Vacuum upholstery weekly using a soft brush attachment.',
+            'Blot spills immediately with a clean, dry, undyed cotton cloth.',
+            'Wipe teak base with a damp microfiber cloth and re-oil annually.',
+            'Position away from harsh direct afternoon sunlight to preserve fabric tone.'
+          ],
+          related: ['kaveri-cane-armchair', 'narmada-travertine-table', 'sahyadri-dining-table']
+        },
+        'kaveri-cane-armchair': {
+          name: 'Kaveri Cane Armchair',
+          category: 'Living Room Furniture',
+          desc: 'A breathable tropical-modern accent chair featuring hand-woven natural rattan cane framed within sculpted, oiled Burma teak.',
+          material: 'Solid Burma Teak · Hand-woven Indonesian Rattan Cane · Natural Linen Cushion',
+          colours: ['Natural Cane', 'Sage Cushion', 'Terracotta Linen'],
+          dimensions: 'W 74 × D 80 × H 76 cm · Seat Height 41 cm',
+          photos: ['https://lh3.googleusercontent.com/aida/ALJJyrD_w3T0Rtl_7UZo2qK6jkCJ8HMrEUZ-94FKkC_BknOGYfTdYlsxA3AjpTl4XgjEUpnVLwc5Km4Cpn4u6Eekix5IooqENoSH4ate_6kSFrufjHyZ6qJ5w--if5cHzrnNX_ACQEMVLPiPnpRknd6sWsxefiAAMqSNi1YYBgSumSmxfiBLtpbwTK3THpu7vHYsvTe_scve7XGbs31Sly_rY5TyYhFESNkM7Qs4uSb3VS6BJLeFylpp', 'https://lh3.googleusercontent.com/aida/ALJJyrAWQu97lPu5xpRiO-hD7rKotLMs4DxDl6owctTh-PJ_AVEuAZJMh_5iGGPdopu8yQSX4_rW5MqRRcJ2Qkbl3QbsNcXi5Lhury7ROYmpwDfLUWi2KUw-k3O7987aCrAwwbOtQo65MAOh6hfonlHvEz2aunKwGUxEdvxVuTL3RN7jwkrKupTNezh8fwlrDbXiTCXxyktxpslkiWJMq3qzWHGvebIVVHjaYD6HK_jLbcHNuTrv', 'https://lh3.googleusercontent.com/aida/ALJJyrALmRoQOuPvUYD75JwPqFKHTdU5h2dU0tGk81avGFvJQ2Ydf7zWARYlPyqHQB7hir48Z4LGqBbLoaSQH_HSeSJgx5kxnR5ayycT7k2KRuYeA-gIwpAkeO0KnZlDNlNGxrzxeYGLu4O4xMRVCWFiloCz4WuWXfIHwzc7NpQsAb9_UW33SRZnWvoJ2wBfByWzXtmqQvBfq3KctKobZ5n-boJzAbOrwZGvBArWW6qkk8I1DzG8Z3F9pRDsle0'],
+          specs: [
+            'Double-layered rattan webbing tensioned by hand for lasting support.',
+            'Gentle 105-degree backrest rake engineered for reading comfort.',
+            'Precision bridal-jointed armrests with hand-sanded chamfers.'
+          ],
+          care: [
+            'Dust cane weave gently with a dry soft-bristle brush.',
+            'Lightly mist natural cane twice a year in dry air-conditioned rooms.',
+            'Spot clean linen seat pad with mild pH-neutral soap.'
+          ],
+          related: ['aarav-lounge-sofa', 'narmada-travertine-table', 'vana-platform-bed']
+        },
+        'sahyadri-dining-table': {
+          name: 'Sahyadri Dining Table',
+          category: 'Dining Room Furniture',
+          desc: 'An architectural eight-seater dining table crafted from wide, book-matched Burma teak planks with a signature 45-degree chamfered underside.',
+          material: 'Seasoned Burma Teak · Food-Safe Natural Hardwax Oil',
+          colours: ['Golden Teak', 'Deep Walnut'],
+          dimensions: 'W 240 × D 105 × H 75 cm · Apron Clearance 67 cm',
+          photos: ['https://lh3.googleusercontent.com/aida/ALJJyrCgVb-i88jTlvM8U2J191JTGhi722Tx7ESFjkH_yXJhg1DVE36MRNxXNauePjCn1POLzs0jXZU6ApIn0hhEN1s6l0ydmdkvg0Emd2rC_51z8E3Kn8XEaQuzjGbsBR4bhX_GwYl4K-rZKkmhNAOqAlRCzY6bHZV1o4id8CdmsqiInRlGJZH_Zp6j7SP0UghloHBd9PNyZbb46MJwPD7aC0WEECoGHgehpR8YddFB9FzMKIDIOVOgVzT6PvuN', 'https://lh3.googleusercontent.com/aida/ALJJyrAekVInXnJrvMqznI00KTdtSf4TiSRC4lAXyGH5OHnK0AGFS8udKkxPXBxYiuRyiItWiUJmUCBkNGsaN4z0MUjGzE5LIJz05yWux4ECfmd2uRBDg6QYGtulFNuQcIByWd7T8a8y4hBvw2mpyXN657sOwXcMerPPz1iIWWc4URT8IGmgTkXaioMu3B2lk87d0ikIiGZFDBMCMMWxFN8Yo6sfH5gG3_U_lRROQXquxNqA2aJmvg', 'https://lh3.googleusercontent.com/aida/ALJJyrBSh7gSfJ5G6fSk20YNht0h8zYUEIQf_Pa2OCrgGnxSBa0DJ03xD4mi9GE1L-XLI781x74MOI4ZLDs9kjY5q8zovLbNikfVc1EYvM-3WbGbrSpD60ti8w8XFoXn13h2rQeTFR8WTrkax1y5X7X8eal5wKNlXvtzgFsssHyga-VyStHly1Sw5z241KevMALIwgQ-eb2xCdVPsPuKq1GqnbY0CyRy5XHjlNA3CQx5Ni_NtQ8EAlLY83s'],
+          specs: [
+            '38 mm thick solid teak tabletop with floating C-channel steel underside stabilizers.',
+            'Seats 8 comfortably (also customizable for 6 or 10 guests).',
+            'Zero-VOC European hardwax oil finish resistant to hot tea and water rings.'
+          ],
+          care: [
+            'Use trivets under hot cookware and wipe spills promptly.',
+            'Avoid harsh ammonia or silicone-based furniture sprays.',
+            'Refresh top coat with CASAORA maintenance oil every 12–18 months.'
+          ],
+          related: ['konkan-sculpted-chair', 'aarav-lounge-sofa', 'arth-writing-desk']
+        },
+        'vana-platform-bed': {
+          name: 'Vana Platform Bed',
+          category: 'Bedroom Furniture',
+          desc: 'A serene low-profile platform bed in solid American walnut and breathable natural cane, designed to anchor calm minimalist bedrooms.',
+          material: 'Solid American Walnut · Natural Rattan Cane · Beechwood Slats',
+          colours: ['Warm Walnut', 'Smoked Oak', 'Natural Teak'],
+          dimensions: 'W 195 × D 215 × H 98 cm (King) · Platform Height 30 cm',
+          photos: ['https://lh3.googleusercontent.com/aida/ALJJyrB830I4aQwrOKnHBD6ABAWpPE2x6JXz0z25gNirOEAG_Y9vT9sDPTWdA5ABaecnVD1xnOxS8XU1HG-z5z7W0nElgBd_OOMNOVLtBjyWJaVEx0Rb4jDale0AFbpUeOcQQRN5AZ43VnZTbtq0V6T5A2M1OBj3gXd1JpY_Y2G0WhnwModRTDtrD8cQFMKI_mqJ2AEKKqESaXLcRiQfJ_RJxvaUkOR7V5WiRxSlbZ58WW9fQ-dnVHc7Zv_x', 'https://lh3.googleusercontent.com/aida/ALJJyrDjUlUGKCBlL-9gqzzxN-L_CK-Be7zf_FVWhyyRZDtXVV0zZeClr_8kNaO1UykHrYstY_TD2sU1NgONScgZwpvbnKSNevcyv5nlYuuc2OB0HcqyNr7LsIEP4HXDW3BvoYz3V6EPs9uHLdOu7wk5nbQPB5LpglsYxXeoRgarNQOOEpis8SzRc_fvvtBJ5f5PI7YuHQjVAlkBhkISeOKbx7VXQJ0kbt0H4WT_L5PYf2jJILyJww', 'https://lh3.googleusercontent.com/aida/ALJJyrBSh7gSfJ5G6fSk20YNht0h8zYUEIQf_Pa2OCrgGnxSBa0DJ03xD4mi9GE1L-XLI781x74MOI4ZLDs9kjY5q8zovLbNikfVc1EYvM-3WbGbrSpD60ti8w8XFoXn13h2rQeTFR8WTrkax1y5X7X8eal5wKNlXvtzgFsssHyga-VyStHly1Sw5z241KevMALIwgQ-eb2xCdVPsPuKq1GqnbY0CyRy5XHjlNA3CQx5Ni_NtQ8EAlLY83s'],
+          specs: [
+            'Heavy-duty slatted mattress base allowing 360-degree airflow.',
+            'Recessed corner joinery eliminates sharp shin-level protrusions.',
+            'Silent felt-lined center support beam for zero squeak.'
+          ],
+          care: [
+            'Wipe timber rails with a soft dry or slightly damp cloth.',
+            'Tighten corner brass bolts once after the first 6 months of seasonal settling.'
+          ],
+          related: ['malhar-fluted-nightstand', 'aarav-lounge-sofa', 'arth-writing-desk']
+        },
+        'arth-writing-desk': {
+          name: 'Arth Executive Writing Desk',
+          category: 'Office Furniture',
+          desc: 'A quiet, clutter-free writing desk featuring fluted solid-oak drawer fronts, brushed brass pulls, and a concealed rear cable trough.',
+          material: 'Solid White Oak · Brushed Brass Hardware',
+          colours: ['Natural White Oak', 'Smoked Walnut'],
+          dimensions: 'W 160 × D 75 × H 75 cm',
+          photos: ['https://lh3.googleusercontent.com/aida/ALJJyrClHAfY-YEXP-Ykb43Qlp2yYECzq1hC-YCfnFKeoU10jS07lFx4SCmEbK4VppIXDh4wXAOMSC3BaUECJrjorZNCiVfiRgF1RYmnZEFI-ky7aiJhv8Cve695vujC7wN5kXMiudDiIkkKj_9nyknkMkU_aPrp8qQXo_-lXpugLPKv2hDnFSVpNxSOF2BvZsd65ciNqiWA3Tne_-lt4OMiH4zgTZRB3shJnw-1F31fVqz_pWdYh8bNGD4PQA', 'https://lh3.googleusercontent.com/aida/ALJJyrDb7udapA3vN5OwEMvP6WNq9cWSuu-d2RTr-m7se_0AHC4LpBsc45RpHJWKjeZ4bhTggypFqiXa1apMf2A8wvc39B6Kz4uhjky_WQeUXRemrbmn8eZLO2PiUddRE5ERvQsPyuM-zF16l2wv0x6HXxZ7eeA2jZhI010PNrtOiy09B2tjGq7Fc1NkMNJ8q_dNN49gtgJhvQEBe3oC67RODJuqWm2FIgxWHI4tqv_rqF_R1SfGJg', 'https://lh3.googleusercontent.com/aida/ALJJyrBSh7gSfJ5G6fSk20YNht0h8zYUEIQf_Pa2OCrgGnxSBa0DJ03xD4mi9GE1L-XLI781x74MOI4ZLDs9kjY5q8zovLbNikfVc1EYvM-3WbGbrSpD60ti8w8XFoXn13h2rQeTFR8WTrkax1y5X7X8eal5wKNlXvtzgFsssHyga-VyStHly1Sw5z241KevMALIwgQ-eb2xCdVPsPuKq1GqnbY0CyRy5XHjlNA3CQx5Ni_NtQ8EAlLY83s'],
+          specs: [
+            'Two soft-close dovetail drawers with felt-lined stationery trays.',
+            'Flip-top solid brass grommet for laptop and lamp cords.',
+            'Matte polyurethane topcoat resists coffee rings and pen indentation.'
+          ],
+          care: [
+            'Use a leather desk blotter under heavy writing or monitor stands.',
+            'Dust with a dry microfiber cloth along the wood grain.'
+          ],
+          related: ['bodhi-study-chair', 'sahyadri-dining-table', 'kaveri-cane-armchair']
+        }
+      };
+
+      // Fallback generator for other slugs from Collections
+      var slug = 'aarav-lounge-sofa';
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var p = params.get('item');
+        if (p) slug = p;
+      } catch (e) {}
+
+      var item = ITEMS[slug] || ITEMS['aarav-lounge-sofa'];
+      document.title = item.name + ' — CASAORA';
+      document.getElementById('bc-category').textContent = item.category;
+      document.getElementById('bc-name').textContent = item.name;
+      document.getElementById('item-category').textContent = item.category;
+      document.getElementById('item-name').textContent = item.name;
+      document.getElementById('item-desc').textContent = item.desc;
+      document.getElementById('item-material').textContent = item.material;
+      document.getElementById('item-dimensions').textContent = item.dimensions;
+      document.getElementById('enquire-cta').href = '../contact/ContactUs.html?furniture=' + encodeURIComponent(item.name) + '&category=' + encodeURIComponent(item.category);
+
+      var mainPhoto = document.getElementById('main-photo');
+      mainPhoto.src = item.photos[0];
+      mainPhoto.alt = item.name;
+
+      var thumbGallery = document.getElementById('thumb-gallery');
+      thumbGallery.innerHTML = item.photos.map(function(src, idx) {
+        return '<button type="button" data-photo="' + src + '" class="thumb-btn aspect-[4/3] overflow-hidden rounded-sm border ' + (idx === 0 ? 'border-light-primary ring-1 ring-light-primary' : 'border-light-outline-variant') + ' bg-light-surface-container">' +
+          '<img src="' + src + '" alt="' + item.name + ' view ' + (idx + 1) + '" class="w-full h-full object-cover">' +
+        '</button>';
+      }).join('');
+
+      thumbGallery.querySelectorAll('.thumb-btn').forEach(function(b) {
+        b.addEventListener('click', function() {
+          mainPhoto.src = b.getAttribute('data-photo');
+          thumbGallery.querySelectorAll('.thumb-btn').forEach(function(x) {
+            x.classList.remove('border-light-primary', 'ring-1', 'ring-light-primary');
+            x.classList.add('border-light-outline-variant');
+          });
+          b.classList.remove('border-light-outline-variant');
+          b.classList.add('border-light-primary', 'ring-1', 'ring-light-primary');
+        });
+      });
+
+      document.getElementById('item-colours').innerHTML = item.colours.map(function(c, i) {
+        return '<span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm border ' + (i === 0 ? 'border-light-primary bg-light-surface-container-low text-light-on-surface' : 'border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant') + ' font-body text-body-sm">' + c + '</span>';
+      }).join('');
+
+      document.getElementById('item-specs').innerHTML = item.specs.map(function(s) {
+        return '<li>' + s + '</li>';
+      }).join('');
+
+      document.getElementById('item-care').innerHTML = item.care.map(function(c) {
+        return '<li>' + c + '</li>';
+      }).join('');
+
+      var relatedGrid = document.getElementById('related-grid');
+      relatedGrid.innerHTML = item.related.map(function(rSlug) {
+        var rel = ITEMS[rSlug] || ITEMS['kaveri-cane-armchair'];
+        return '<article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">' +
+          '<div class="aspect-[4/3] bg-light-surface-container overflow-hidden">' +
+            '<img src="' + rel.photos[0] + '" alt="' + rel.name + '" class="w-full h-full object-cover">' +
+          '</div>' +
+          '<div class="p-gutter-lg flex flex-col gap-gutter-xs">' +
+            '<span class="font-label text-label-md text-light-secondary uppercase">' + rel.category + '</span>' +
+            '<h3 class="font-headline text-headline-sm text-light-on-surface">' + rel.name + '</h3>' +
+            '<p class="font-label text-label-md text-light-on-surface-variant tabular-nums">' + rel.dimensions + '</p>' +
+          '</div>' +
+          '<footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-light-outline-variant">' +
+            '<a href="../furniture-detail/FurnitureDetail.html?item=' + encodeURIComponent(rSlug) + '" class="block text-center border border-light-primary text-light-primary py-2 rounded-sm font-body text-label-lg uppercase tracking-wider hover:bg-light-surface-container transition-colors duration-state-change">View Details</a>' +
+          '</footer>' +
+        '</article>';
+      }).join('');
+    })();
+  </script>
+
+
+</body></html>
