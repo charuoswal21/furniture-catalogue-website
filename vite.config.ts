@@ -27,6 +27,40 @@ export default defineConfig(() => {
           }
         },
       },
+      {
+        name: 'sync-sitemap-origin',
+        apply: 'build',
+        closeBundle(error?: Error): void {
+          if (error) {
+            return;
+          }
+          const rawOrigin =
+            process.env.SITE_URL ||
+            process.env.VITE_SITE_URL ||
+            process.env.VERCEL_PROJECT_PRODUCTION_URL ||
+            process.env.VERCEL_URL;
+          if (!rawOrigin) {
+            return;
+          }
+          const normalizedOrigin = (
+            rawOrigin.startsWith('http://') || rawOrigin.startsWith('https://')
+              ? rawOrigin
+              : `https://${rawOrigin}`
+          ).replace(/\/+$/, '');
+          const defaultOrigin =
+            'https://ais-pre-oeyui2obmmlnjclnp7xlg7-605547746111.asia-east1.run.app';
+          const distDir = path.resolve(__dirname, 'dist');
+          for (const fileName of ['sitemap.xml', 'robots.txt']) {
+            const filePath = path.join(distDir, fileName);
+            if (fs.existsSync(filePath)) {
+              const updated = fs
+                .readFileSync(filePath, 'utf8')
+                .replaceAll(defaultOrigin, normalizedOrigin);
+              fs.writeFileSync(filePath, updated, 'utf8');
+            }
+          }
+        },
+      },
     ],
     resolve: {
       alias: {
